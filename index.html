@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acceso | Centro de asistencia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#"><span class="brand-mark">A</span><span>acceso</span></a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <button class="nav-item active" data-section="panel"><span class="nav-icon">▦</span> Panel</button>
+          <button class="nav-item" data-section="sesiones"><span class="nav-icon">◉</span> Sesiones</button>
+          <button class="nav-item" data-section="guias"><span class="nav-icon">◇</span> Guías</button>
+          <button class="nav-item" data-section="actividad"><span class="nav-icon">↗</span> Actividad</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <button class="nav-item"><span class="nav-icon">?</span> Ayuda</button>
+          <button class="profile"><span class="avatar avatar-small">AM</span><span><b>Ana Morales</b><small>Administradora</small></span><span class="dots">···</span></button>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>Centro de asistencia</span><i>/</i><strong id="page-title">Mi asistencia</strong></div>
+          <div class="topbar-actions"><button class="icon-button" aria-label="Notificaciones">♧<span class="notification-dot"></span></button><button class="avatar">AM</button></div>
+        </header>
+
+        <section class="content hidden" id="admin-view">
+          <div class="welcome-row">
+            <div><p class="eyebrow">Viernes, 1 de agosto</p><h1>Buenos días, Ana</h1><p class="subtle">Aquí tienes el estado de tus asistencias hoy.</p></div>
+            <button class="primary-button" id="create-session"><span>＋</span> Crear sesión</button>
+          </div>
+
+          <div class="metrics">
+            <article class="metric-card"><span class="metric-icon purple">◉</span><div><span class="metric-label">Sesiones activas</span><b class="metric-value">03</b><span class="metric-note positive">↑ 2 desde ayer</span></div></article>
+            <article class="metric-card"><span class="metric-icon blue">◷</span><div><span class="metric-label">Pendientes</span><b class="metric-value">05</b><span class="metric-note">Requieren atención</span></div></article>
+            <article class="metric-card"><span class="metric-icon orange">◒</span><div><span class="metric-label">Tiempo promedio</span><b class="metric-value">18 <small>min</small></b><span class="metric-note positive">↓ 12% esta semana</span></div></article>
+          </div>
+
+          <div class="main-grid">
+            <section class="card sessions-card">
+              <div class="card-heading"><div><h2>Sesiones activas</h2><p>Personas a las que estás asistiendo ahora.</p></div><button class="text-button" id="view-all">Ver todas <span>→</span></button></div>
+              <div class="session-list">
+                <article class="session-row">
+                  <div class="user-avatar lavender">JV</div><div class="session-person"><b>Javier Valdez</b><span>Soporte de facturación</span></div>
+                  <div class="session-status"><span class="status-dot"></span> En curso</div><span class="session-time">12:38</span><button class="join-button" data-person="Javier Valdez">Unirse</button>
+                </article>
+                <article class="session-row">
+                  <div class="user-avatar peach">MC</div><div class="session-person"><b>María Castillo</b><span>Configuración inicial</span></div>
+                  <div class="session-status"><span class="status-dot"></span> En curso</div><span class="session-time">08:21</span><button class="join-button" data-person="María Castillo">Unirse</button>
+                </article>
+                <article class="session-row">
+                  <div class="user-avatar mint">CR</div><div class="session-person"><b>Carlos Rojas</b><span>Actualización de equipo</span></div>
+                  <div class="session-status"><span class="status-dot"></span> En curso</div><span class="session-time">03:45</span><button class="join-button" data-person="Carlos Rojas">Unirse</button>
+                </article>
+              </div>
+            </section>
+
+            <section class="card activity-card"><div class="card-heading"><div><h2>Actividad reciente</h2><p>Últimos movimientos en tu equipo.</p></div><button class="more-button">•••</button></div>
+              <div class="activity-list">
+                <div class="activity"><span class="activity-icon green">✓</span><p><b>Sesión finalizada</b><span>Laura Méndez · hace 12 min</span></p></div>
+                <div class="activity"><span class="activity-icon purple">↗</span><p><b>Nueva solicitud</b><span>Diego Fernández · hace 24 min</span></p></div>
+                <div class="activity"><span class="activity-icon blue">▣</span><p><b>Guía compartida</b><span>Guía de instalación · hace 1 h</span></p></div>
+              </div>
+            </section>
+          </div>
+
+          <section class="requests-section"><div class="section-title"><div><h2>Solicitudes pendientes</h2><p>Usuarios que necesitan tu ayuda.</p></div><button class="filter-button">☷ Filtrar</button></div>
+            <div class="request-table card">
+              <div class="table-head"><span>USUARIO</span><span>ASUNTO</span><span>SOLICITADO</span><span>ESTADO</span><span></span></div>
+              <div class="table-row"><span class="table-user"><span class="user-avatar blue-avatar">DF</span><b>Diego Fernández</b></span><span>Problema de conexión</span><span>Hace 24 min</span><span><em class="tag yellow">Pendiente</em></span><button class="accept-button">Aceptar</button></div>
+              <div class="table-row"><span class="table-user"><span class="user-avatar rose">LP</span><b>Lucía Paredes</b></span><span>Acceso a la plataforma</span><span>Hace 41 min</span><span><em class="tag yellow">Pendiente</em></span><button class="accept-button">Aceptar</button></div>
+              <div class="table-row"><span class="table-user"><span class="user-avatar amber">RS</span><b>Roberto Salinas</b></span><span>Consulta sobre reporte</span><span>Hace 1 h</span><span><em class="tag gray">En espera</em></span><button class="accept-button">Aceptar</button></div>
+            </div>
+          </section>
+        </section>
+
+        <section class="content" id="user-view">
+          <div class="mobile-access">
+            <div class="mobile-status"><span>9:41</span><span>●●● ▰</span></div>
+            <div class="mobile-brand"><span class="brand-mark">A</span><b>acceso</b></div>
+            <div class="welcome-illustration"><div class="illustration-circle">⌁</div><span class="illustration-spark one">✦</span><span class="illustration-spark two">✦</span></div>
+            <div class="mobile-copy"><span class="eyebrow">ASISTENCIA REMOTA SEGURA</span><h1>Bienvenido</h1><p>Conéctate con tu especialista para recibir ayuda desde tu celular.</p></div>
+            <button class="mobile-access-button" id="start-help">Acceder <span>→</span></button>
+            <p class="permission-disclaimer">Al continuar, podrás autorizar cámara, micrófono y compartir pantalla. Tú decides qué compartir.</p>
+            <div class="mobile-security"><span>⌁</span><p><b>Tu privacidad es importante</b><small>Solo se solicitarán permisos cuando inicies la asistencia.</small></p></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="mode-switcher"><span>Vista</span><button class="mode" data-mode="admin">Admin</button><button class="mode active" data-mode="user">Usuario</button></div>
+
+    <div class="modal-backdrop hidden" id="modal"><div class="modal"><button class="modal-close" id="close-modal">×</button><span class="modal-symbol">✦</span><h2 id="modal-title">Nueva sesión</h2><p id="modal-text">Se enviará una invitación de asistencia al usuario seleccionado.</p><div id="login-fields" class="hidden" style="display:grid;gap:10px;text-align:left;margin-top:18px"><label style="font-size:11px;font-weight:700;color:#626070">Usuario<input id="admin-user" autocomplete="username" style="display:block;width:100%;margin-top:5px;border:1px solid #dddbe8;border-radius:7px;padding:10px;font:13px Manrope" /></label><label style="font-size:11px;font-weight:700;color:#626070">Contraseña<input id="admin-password" type="password" autocomplete="current-password" style="display:block;width:100%;margin-top:5px;border:1px solid #dddbe8;border-radius:7px;padding:10px;font:13px Manrope" /></label><small id="login-error" class="hidden" style="color:#cf5364;font-size:11px">Usuario o contraseña incorrectos.</small></div><div class="modal-actions"><button class="secondary-button" id="cancel-modal">Cancelar</button><button class="primary-button" id="confirm-modal">Continuar</button></div></div></div>
+    <div id="toast" class="toast hidden"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
