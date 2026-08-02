@@ -1,0 +1,9 @@
+{
+  "name": "acceso",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Panel de administración y acceso móvil para asistencia remota.",
+  "scripts": {
+    "build": "rm -rf dist && mkdir -p dist && cp index.html styles.css app.js dist/"
+  }
+}
